@@ -1,11 +1,11 @@
-﻿BẢNG XENEON 2.3 (bản thử)
+﻿BẢNG XENEON 2.4 (bản thử)
 Tạo bởi Wise-is
 
 Bảng cảm ứng cho màn Corsair Xeneon Edge: mở ứng dụng, âm lượng, nhạc, lời bài hát, thời tiết, YouTube, Facebook, Spotify.
 Chạy trên Windows 10, 11 (64-bit). Không cần quyền quản trị, không cần iCUE.
 
 CÁCH CÀI
-1. Tải CaiDat-BangXeneon.exe về máy.
+1. Tải file CaiDat-BangXeneon.exe về máy.
 2. Mở CaiDat-BangXeneon.exe, bấm Cài đặt, rồi bấm Mở Bảng Xeneon.
 3. Windows hiện bảng xanh "Windows protected your PC" vì app chưa mua chữ ký số. Nếu bạn tin người gửi file này cho bạn thì bấm More info, rồi Run anyway.
 
@@ -15,6 +15,9 @@ Hoặc mở cửa sổ Bảng Xeneon, mục Cài đặt, bấm Dùng màn này.
 
 ĐANG DÙNG BẢN 1
 Bản 2 cài riêng bên cạnh, bản 1 vẫn còn. Mở bản nào thì bản kia tự tắt.
+
+NGÔN NGỮ (mới)
+- App có tiếng Việt và tiếng Anh. Đổi ở mục Cài đặt, hoặc bấm góc phải trên của bộ cài.
 
 THẺ GAME
 - Cửa sổ Bảng Xeneon > Bố cục > bấm + Game (hoặc Thêm trang > Game).
@@ -32,7 +35,7 @@ THÚ CƯNG
 - Chạm vào nó rồi chọn cá hoặc bóng trên đầu. Bóng và cá kéo, ném bằng tay được. Chơi nhiều thì mở thêm đồ đeo.
 - Ảnh của bạn: chọn ảnh PNG nền trong suốt hoặc nền một màu, hoặc ảnh GIF.
 
-HIỆU ỨNG, KỆ TẠM, BẢNG VẼ (mới)
+HIỆU ỨNG, KỆ TẠM, BẢNG VẼ
 - Mục Hiệu ứng: gợn nước, sao, cánh hoa khi chạm chỗ trống; sóng nhạc chạy theo tiếng máy phát ra loa, không dùng micro.
 - Kệ tạm: kéo ảnh, file từ màn chính thả vào. Lấy ra thì kéo bằng chuột, hoặc chạm vào món đó, bấm Chép rồi Ctrl+V.
 - Bảng vẽ: viết, vẽ bằng ngón tay, tự lưu trong máy.
@@ -54,3 +57,28 @@ Chỉ lấy thời tiết (Open-Meteo) và lời bài hát (LRCLIB, có gửi t�
 
 GỠ APP
 Cài đặt của Windows, mục Ứng dụng đã cài đặt, chọn Bảng Xeneon 2.
+
+
+----------------------------------------
+ENGLISH
+
+Xeneon Board 2.4, made by Wise-is
+A touch board for the Corsair Xeneon Edge: apps, volume, music, lyrics, weather, games, photos and pets.
+Windows 10 or 11 (64-bit). No admin rights and no iCUE needed.
+
+INSTALL
+1. Download CaiDat-BangXeneon.exe.
+2. Open CaiDat-BangXeneon.exe, click Install, then Open the board.
+3. Windows may show "Windows protected your PC" because the app has no paid signature. If you trust whoever sent you this file, click More info, then Run anyway.
+
+LANGUAGE
+Settings > Language, or the top right corner of the installer.
+
+EDGE SCREEN NOT FOUND
+In Windows display settings choose Extend and set that screen to 2560 x 720 (720 x 2560 when upright).
+
+ONLINE USE
+Only weather (Open-Meteo) and lyrics (LRCLIB, which receives the song title and artist). Turn lyrics off to stop sending titles.
+
+REMOVE
+Windows Settings > Installed apps > Xeneon Board 2 (or Bảng Xeneon 2).
