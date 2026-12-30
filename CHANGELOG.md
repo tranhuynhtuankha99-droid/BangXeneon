@@ -1,5 +1,12 @@
 # Các bản
 
+## 2.4
+- Thêm tiếng Anh cho cả app và bộ cài, đổi trong mục Cài đặt / English added to the app and installer
+- Sửa nền bị đen hoặc đứng hình sau khi màn hình ngủ
+- Sửa sóng nhạc không chạy
+- Kéo thẻ không còn bị lệch hướng, có thêm tay kéo ở cạnh phải và cạnh dưới
+- Cửa sổ chỉnh không còn bị phóng to theo khi kéo rộng
+
 ## 2.3
 - Hai thú cưng chơi chung, ăn cá, đuổi bóng, đồ đeo mở dần, pet từ ảnh của bạn
 - Hiệu ứng khi chạm, sóng nhạc, kệ tạm, bảng vẽ tay
