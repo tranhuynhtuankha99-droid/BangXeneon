@@ -1,0 +1,56 @@
+﻿BẢNG XENEON 2.3 (bản thử)
+Tạo bởi Wise-is
+
+Bảng cảm ứng cho màn Corsair Xeneon Edge: mở ứng dụng, âm lượng, nhạc, lời bài hát, thời tiết, YouTube, Facebook, Spotify.
+Chạy trên Windows 10, 11 (64-bit). Không cần quyền quản trị, không cần iCUE.
+
+CÁCH CÀI
+1. Tải CaiDat-BangXeneon.exe về máy.
+2. Mở CaiDat-BangXeneon.exe, bấm Cài đặt, rồi bấm Mở Bảng Xeneon.
+3. Windows hiện bảng xanh "Windows protected your PC" vì app chưa mua chữ ký số. Nếu bạn tin người gửi file này cho bạn thì bấm More info, rồi Run anyway.
+
+NẾU BÁO "CHƯA THẤY MÀN EDGE"
+Vào cài đặt màn hình của Windows, chọn Mở rộng (Extend), chỉnh màn đó thành 2560 x 720 (dựng dọc thì 720 x 2560).
+Hoặc mở cửa sổ Bảng Xeneon, mục Cài đặt, bấm Dùng màn này.
+
+ĐANG DÙNG BẢN 1
+Bản 2 cài riêng bên cạnh, bản 1 vẫn còn. Mở bản nào thì bản kia tự tắt.
+
+THẺ GAME
+- Cửa sổ Bảng Xeneon > Bố cục > bấm + Game (hoặc Thêm trang > Game).
+- Lướt trái phải trên thẻ để chọn, bấm bìa ở giữa để chơi. Game chưa cài thì Steam sẽ hỏi cài.
+- Game ngoài Steam: mục Ứng dụng > Thẻ Game, chọn game rồi bấm vào nó để đặt ảnh bìa.
+- App chỉ đọc danh sách game có sẵn trong máy, không cần đăng nhập Steam.
+
+NÚT LÀM NHIỀU VIỆC, KHUNG ẢNH
+- Cửa sổ Bảng Xeneon > Nút và ảnh. Bấm Thêm thẻ nút hoặc Thêm khung ảnh để đưa lên trang đang xem.
+- Nút: tự đặt tên, hình, màu và tối đa 10 việc. Việc Hẹn tắt máy hiện dòng đỏ trên cùng, chạm Hủy để bỏ. Tắt app thì hẹn cũng mất.
+- Khung ảnh: chọn một thư mục là tự chạy, chạm vào ảnh để sang tấm khác. Ảnh chỉ đọc trong máy, không gửi đi đâu.
+
+THÚ CƯNG
+- Nuôi được hai con, tự đi lại, rượt nhau, nhảy, ngủ cạnh nhau. Chỉnh ở mục Thú cưng.
+- Chạm vào nó rồi chọn cá hoặc bóng trên đầu. Bóng và cá kéo, ném bằng tay được. Chơi nhiều thì mở thêm đồ đeo.
+- Ảnh của bạn: chọn ảnh PNG nền trong suốt hoặc nền một màu, hoặc ảnh GIF.
+
+HIỆU ỨNG, KỆ TẠM, BẢNG VẼ (mới)
+- Mục Hiệu ứng: gợn nước, sao, cánh hoa khi chạm chỗ trống; sóng nhạc chạy theo tiếng máy phát ra loa, không dùng micro.
+- Kệ tạm: kéo ảnh, file từ màn chính thả vào. Lấy ra thì kéo bằng chuột, hoặc chạm vào món đó, bấm Chép rồi Ctrl+V.
+- Bảng vẽ: viết, vẽ bằng ngón tay, tự lưu trong máy.
+- Có sẵn mẫu trang "Bảng vẽ và kệ" ở mục Bố cục, Thêm trang.
+
+LÚC MỚI MỞ MÁY
+- Cửa sổ chỉnh không tự bật lên. Muốn thu nhỏ cả bảng trên màn Edge thì vào Cài đặt, bật "Mở máy lên thì thu nhỏ bảng".
+
+HÌNH NỀN
+Bỏ video (mp4) hoặc ảnh vào Tài liệu\Bang Xeneon\videos, app tự nhận.
+
+DÙNG
+- Vuốt ngang trên màn Edge để đổi trang. Thêm trang (tối đa 6) ở cửa sổ Bảng Xeneon, mục Bố cục.
+- Nút hình màn hình hoặc Ctrl+Alt+E: chuyển qua lại với Windows.
+- iCUE đang mở sẽ chiếm màn Edge. Muốn thấy Windows ở đó thì thoát iCUE.
+
+APP LÊN MẠNG LÀM GÌ
+Chỉ lấy thời tiết (Open-Meteo) và lời bài hát (LRCLIB, có gửi tên bài và ca sĩ để tìm). Tắt mục Lời nhạc thì không gửi tên bài nữa.
+
+GỠ APP
+Cài đặt của Windows, mục Ứng dụng đã cài đặt, chọn Bảng Xeneon 2.
