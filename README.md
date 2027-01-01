@@ -27,11 +27,11 @@ Có tiếng Việt và tiếng Anh. **[English below](#english)**
 
 ## Cài đặt
 
-1. Tải [CaiDat-BangXeneon.exe](CaiDat-BangXeneon.exe) (bản 2.4), bấm vào tên file rồi bấm nút tải xuống.
+1. Tải [CaiDat-BangXeneon.exe](CaiDat-BangXeneon.exe) (bản 2.4.2), bấm vào tên file rồi bấm nút tải xuống.
 2. Mở lên, bấm **Cài đặt**. Không cần quyền quản trị.
 3. App chưa có chữ ký số nên Windows có thể hiện "Windows protected your PC". Bấm **More info**, rồi **Run anyway** nếu bạn tin nguồn tải.
 
-Mã kiểm tra SHA-256: `eb4e40d0d4e54c2b7ddaccb7a73fdf8f950a3ff126bfe1e06d129c34dc907964`
+Mã kiểm tra SHA-256: `66508280e9341b42c4aeb873e9e3d3f8a681c69ce0d945564a0fbc36e091ade1`
 
 Cần Windows 10 hoặc 11, 64-bit. Màn Edge phải ở chế độ **Mở rộng (Extend)**. Hướng dẫn đầy đủ: [docs/HUONG-DAN.txt](docs/HUONG-DAN.txt).
 
@@ -67,7 +67,7 @@ A native Windows touch board for the **Corsair Xeneon Edge** (2560 x 720). No iC
 
 **Install**
 
-1. Download [CaiDat-BangXeneon.exe](CaiDat-BangXeneon.exe) (version 2.4): open the file page and click the download button.
+1. Download [CaiDat-BangXeneon.exe](CaiDat-BangXeneon.exe) (version 2.4.2): open the file page and click the download button.
 2. Run it and click **Install**. To switch the installer's language, use the link in its top right corner.
 3. The app has no digital signature, so Windows may show "Windows protected your PC". If you trust the source, click **More info**, then **Run anyway**.
 

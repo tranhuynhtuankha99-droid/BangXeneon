@@ -1,5 +1,9 @@
 # Các bản
 
+## 2.4.2
+- Mở máy lên là widget và hình nền hiện sẵn trên màn Edge / The board and wallpaper always show at startup
+- Công tắc lúc mở máy giờ chỉ thu nhỏ cửa sổ chỉnh, không ẩn bảng / The startup switch now only minimizes the settings window
+
 ## 2.4
 - Thêm tiếng Anh cho cả app và bộ cài, đổi trong mục Cài đặt / English added to the app and installer
 - Sửa nền bị đen hoặc đứng hình sau khi màn hình ngủ
