@@ -1,4 +1,4 @@
-﻿BẢNG XENEON 2.4 (bản thử)
+﻿BẢNG XENEON 2.4.2 (bản thử)
 Tạo bởi Wise-is
 
 Bảng cảm ứng cho màn Corsair Xeneon Edge: mở ứng dụng, âm lượng, nhạc, lời bài hát, thời tiết, YouTube, Facebook, Spotify.
@@ -42,7 +42,7 @@ HIỆU ỨNG, KỆ TẠM, BẢNG VẼ
 - Có sẵn mẫu trang "Bảng vẽ và kệ" ở mục Bố cục, Thêm trang.
 
 LÚC MỚI MỞ MÁY
-- Cửa sổ chỉnh không tự bật lên. Muốn thu nhỏ cả bảng trên màn Edge thì vào Cài đặt, bật "Mở máy lên thì thu nhỏ bảng".
+- Bảng và hình nền hiện sẵn trên màn Edge, cửa sổ chỉnh tự thu nhỏ dưới khay cạnh đồng hồ. Đổi ở Cài đặt, "Tự thu nhỏ cửa sổ này khi mở máy".
 
 HÌNH NỀN
 Bỏ video (mp4) hoặc ảnh vào Tài liệu\Bang Xeneon\videos, app tự nhận.
@@ -62,7 +62,7 @@ Cài đặt của Windows, mục Ứng dụng đã cài đặt, chọn Bảng Xe
 ----------------------------------------
 ENGLISH
 
-Xeneon Board 2.4, made by Wise-is
+Xeneon Board 2.4.2, made by Wise-is
 A touch board for the Corsair Xeneon Edge: apps, volume, music, lyrics, weather, games, photos and pets.
 Windows 10 or 11 (64-bit). No admin rights and no iCUE needed.
 
